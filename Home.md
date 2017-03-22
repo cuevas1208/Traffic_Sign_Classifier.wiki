@@ -4,15 +4,7 @@
   <div class="entry">
 <p></p>
 
-<p style="text-align:center; font-size:75%; font-style: italic;">Examples of images, taken from the Kaggle and the Chars74k website</p>
-
-<p>This is a <a href="http://arxiv.org/abs/1409.1556">VGG</a> style convolution neural network with heavy data augmentation. It gets 83.3% on a holdout validation dataset of 6,220 images and <a href="https://www.kaggle.com/c/street-view-getting-started-with-julia/leaderboard">first place</a> on the Kaggle leaderboards.</p>
-
-<h2 id="image-pre-processing">Image pre-processing</h2>
-
-<p>
-Prepocessing the data will help the neural network to produce accurate forecasts.In other to get better results with predicting external images, pre-processing and augmentation techniques were used to rescale, change image view angle, and brightness. Data set for was previewlee resized to 32x32, and thought the pre-processing processes it was stretch by a factor or 1.3. 
-</p>
+<p>This is a CNN style convolution neural network with heavy data augmentation. It gets 93.3% on a holdout validation dataset of 4,410 images and 91.2% on the test dataset of 12,630 images</p>
 
 <p>
 Knowing that traffic signs can dramatically change brightness dues to times of the day, or weather, jittered was used to randomizing brightness tones. 
@@ -92,30 +84,19 @@ INPUT => CONV => ELU => POOL => CONV => ELU CONV => ELU => POOL => FC => ELU => 
   </tbody>
 </table>
 
-<h2 id="training-algorithm">Training Algorithm</h2>
-
-<p>The network was trained with stochastic gradient descent (SGD) and Nesterov momentum fixed at 0.9. Training was done in 300 iterations with an initial learning rate of 0.03, after 225 epochs the learning rate was dropped to 0.003 and then dropped again to 0.0003 after 275 epochs. This allowed the network to fine-tune itself with smaller updates once the classification accuracy got very high.</p>
-
-<p class="center"><img src="http://i.imgur.com/bOayn0t.jpg" alt="training_plot" /></p>
-
-<p style="text-align:center; font-size:75%; font-style: italic;">Training plot showing categorical cross entropy and percent correct on validation set</p>
-
 <h2 id="data-augmentation">Data augmentation</h2>
 
-<p>Data augmentation is done to artificially increase the size of the dataset. Various affine transformations are applied to slightly perturb each image so that the network will receive a different variation of each image on every iteration.</p>
+<p> 
+Data  augmentation is  fundamentally  important  for improving the performance  of  the networks, it allows the network to learn the important features that are invariant  for  the  object  classes, rather  than  the artifact
+of the training images. We have explored many different ways of doing augmentation to artificially increase the size of the dataset. 
+</p>
 
 <ul>
-  <li>Random rotations between -10 and 10 degrees.</li>
-  <li>Random translation between -10 and 10 pixels in any direction.</li>
-  <li>Random zoom between factors of 1 and 1.3.</li>
-  <li>Random shearing between -25 and 25 degrees.</li>
-  <li>Bool choice to invert colors.</li>
-  <li>Sobel edge detector applied to 1/4 of images.</li>
+  <li>Random rotations between -20 and 20 degrees.</li>
+  <li>Zoom factor increase of 1.3.</li>
+  <li>Random Brightness factor</li>
 </ul>
 
-<p class="center"><img src="http://i.imgur.com/vNkJrKi.png =128x" alt="Original" /><img src="http://i.imgur.com/0G8Khxv.gif =128x" alt="Augmented" /></p>
-
-<p style="text-align:center; font-size:75%; font-style: italic;">On the left is the original image, on the right are possible variations that the network can receive as input.</p>
 
 <h3 id="references">References</h3>
 
