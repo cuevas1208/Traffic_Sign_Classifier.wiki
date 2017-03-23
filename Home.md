@@ -6,10 +6,6 @@
 
 <p>This is a convolution neural network with heavy data augmentation. It gets 93.3% on a holdout validation dataset of 4,410 images and 91.2% on the test dataset of 12,630 images</p>
 
-<p>
-Knowing that traffic signs can dramatically change brightness dues to times of the day, or weather, jittered was used to randomizing brightness tones. 
-</p>
-
 <h2 id="architecture">Architecture</h2>
 <p>
 INPUT => CONV => ELU => POOL => CONV => ELU CONV => ELU => POOL => FC => ELU => FC
@@ -97,6 +93,9 @@ of the training images. We have explored many different ways of doing augmentati
   <li>Random Brightness factor</li>
 </ul>
 
+<p>
+Knowing that traffic signs can dramatically change brightness dues to times of the day, or weather, jittered was used to randomizing brightness tones. 
+</p>
 
 <h3 id="references">References</h3>
 
