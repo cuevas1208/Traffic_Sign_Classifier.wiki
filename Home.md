@@ -101,11 +101,9 @@ Knowing that traffic signs can dramatically change brightness dues to times of t
 
 <ul>
   <li>Karen Simonyan, Andrew Zisserman, “Very Deep Convolutional Networks for Large-Scale Image Recognition”, <a href="http://arxiv.org/abs/1409.1556">link</a></li>
+  <li>Sebastian Rubers, “An overview of Gradient descent optimization algorithms”, <a href="http://sebastianruder.com/optimizing-gradient-descent/index.html#adam">link</a></li>
   <li>Ren Wu, Shengen Yan, Hi Shan, Qingqing Dang, Gang Sun, “Deep Image: Scaling up Image Recognition”, <a href="http://arxiv.org/vc/arxiv/papers/1501/1501.02876v1.pdf">link</a></li>
   <li>Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton, “ImageNet Classification with Deep Convolutional Neural Networks”, <a href="http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks">link</a></li>
-  <li>Sander Dieleman, “Classifying plankton with deep neural networks”, <a href="http://benanne.github.io/2015/03/17/plankton.html">link</a></li>
-  <li>Kaiming He, “Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification”, <a href="http://arxiv.org/pdf/1502.01852v1.pdf">link</a></li>
-  <li>Xavier Glorot, Yoshua Bengio, “Understanding the difficulty of training deep feedforward neural networks”, <a href="http://jmlr.org/proceedings/papers/v9/glorot10a/glorot10a.pdf">link</a></li>
 </ul>
 
   </div>
