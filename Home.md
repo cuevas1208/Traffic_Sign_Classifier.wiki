@@ -44,6 +44,11 @@ INPUT => CONV => ELU => POOL => CONV => ELU CONV => ELU => POOL => FC => ELU => 
     </tr>
     <tr>
       <td style="text-align: center">Convolution</td>
+      <td style="text-align: center">32</td>
+      <td style="text-align: center">1x1</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">Convolution</td>
       <td style="text-align: center">64</td>
       <td style="text-align: center">4x4</td>
     </tr>
