@@ -104,7 +104,7 @@ of the training images. We have explored many different ways of doing augmentati
 Knowing that traffic signs can dramatically change brightness dues to times of the day, or weather, jittered was used to randomizing brightness tones.
 </p>
 
-<a href="https://ibb.co/kbiWbF"><img src="https://preview.ibb.co/eCe4wF/augment.png" alt="augment" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>photo hosting ebay</a><br />
+<a href="https://ibb.co/kbiWbF"><img src="https://preview.ibb.co/eCe4wF/augment.png" alt="augment" border="0"></a><br /><br />
 
 <ul>
   <li>Karen Simonyan, Andrew Zisserman, “Very Deep Convolutional Networks for Large-Scale Image Recognition”, <a href="http://arxiv.org/abs/1409.1556">link</a></li>
