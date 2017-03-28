@@ -96,6 +96,8 @@ of the training images. We have explored many different ways of doing augmentati
   <li>Random rotations between -20 and 20 degrees.</li>
   <li>Zoom factor increase of 1.3.</li>
   <li>Random Brightness factor</li>
+  <li>Shear</li>
+  <li>Translation</li>
 </ul>
 
 <p>
