@@ -4,7 +4,7 @@
   <div class="entry">
 <p></p>
 
-<p>This is a convolution neural network with heavy data augmentation. It gets 93.3% on a holdout validation dataset of 4,410 images and 91.2% on the test dataset of 12,630 images</p>
+<p>This is a convolution neural network with heavy data augmentation. It gets 95.3% on a holdout validation dataset of 4,410 images and 81.2% on the test dataset of 12,630 images</p>
 
 <h2 id="architecture">Architecture</h2>
 <p>
