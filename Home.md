@@ -109,6 +109,7 @@ Knowing that traffic signs can dramatically change brightness dues to times of t
   <li>Sebastian Rubers, “An overview of Gradient descent optimization algorithms”, <a href="http://sebastianruder.com/optimizing-gradient-descent/index.html#adam">link</a></li>
   <li>Ren Wu, Shengen Yan, Hi Shan, Qingqing Dang, Gang Sun, “Deep Image: Scaling up Image Recognition”, <a href="http://arxiv.org/vc/arxiv/papers/1501/1501.02876v1.pdf">link</a></li>
   <li>Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton, “ImageNet Classification with Deep Convolutional Neural Networks”, <a href="http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks">link</a></li>
+  <li>Djork-Arne Clevert, Thomas Unterthiner & Sepp Hochreiter, “Fast and Accurate Deep Network Learning by Exponential Linear Units (ELUs)”, <a href="https://arxiv.org/pdf/1511.07289.pdf">link</a></li>
 </ul>
 
   </div>
